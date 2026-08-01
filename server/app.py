@@ -1,5 +1,6 @@
 from flask import Flask
 from server.config import db, migrate, bcrypt
+from server import models
 
 print("App is starting...")
 
